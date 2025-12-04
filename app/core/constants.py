@@ -1,0 +1,6 @@
+from decimal import Decimal
+
+NAME_LENGTH = 25
+DECIMAL_PLACES = 2
+DECIMAL_MAX_DIGITS = 10
+MAX_DEPOSIT = Decimal("10000")
